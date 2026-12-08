@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Study</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 16px;
+  background: #101827;
+  color: #edf2f7;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel {
+  width: min(760px, 100%);
+  background: #192538;
+  border: 1px solid #30415b;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 18px 55px #0006;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(25px, 5vw, 34px);
+}
+
+.sub {
+  color: #aab8ca;
+  margin: 0 0 24px;
+}
+
+.brand {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8fc5ff;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #cbd5e1;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 9px;
+  border: 1px solid #465a76;
+  background: #0f1928;
+  color: white;
+  font-size: 17px;
+}
+
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #3987d8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2875c4;
+}
+
+#error {
+  color: #ff9999;
+  min-height: 20px;
+  font-size: 14px;
+}
+
+#directory {
+  display: none;
+}
+
+.entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0;
+  border-top: 1px solid #30415b;
+}
+
+.entry h2 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.entry p {
+  color: #aab8ca;
+  font-size: 14px;
+  margin: 0;
+}
+
+a {
+  color: #8fc5ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.note {
+  margin-top: 22px;
+  color: #8495aa;
+  font-size: 12px;
+}
+
+@media(max-width:540px) {
+  .panel {
+    padding: 22px 18px;
+  }
+
+  .entry {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="panel">
+
+<section id="login">
+
+  <div class="brand">Lucas Study</div>
+
+  <h1>Welcome back.</h1>
+
+  <p class="sub">
+    Enter the password to access your study directory.
+  </p>
+
+  <label for="password">Password</label>
+
+  <input
+    id="password"
+    type="password"
+    placeholder="Enter password"
+    autocomplete="off"
+  >
+
+  <button type="button" id="unlockButton">
+    Unlock
+  </button>
+
+  <p id="error"></p>
+
+</section>
+
+
+<section id="directory">
+
+  <div class="brand">Lucas Study</div>
+
+  <h1>Your Study Space</h1>
+
+  <p class="sub">
+    A collection of games, tools, and useful websites.
+  </p>
+
+
+  <div class="entry">
+    <div>
+      <h2>Sumi</h2>
+      <p>Full unblocked browser</p>
+    </div>
+    <a href="https://quillstudy.s3.amazonaws.com/index.html" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>Arnav Games</h2>
+      <p>Variety of games</p>
+    </div>
+    <a href="https://arnav-games.vercel.app/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>Bossier Schools</h2>
+      <p>Games + AI + Proxy</p>
+    </div>
+    <a href="https://bossierschools.it.com/index.html" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>Classroom 6x</h2>
+      <p>200+ Games</p>
+    </div>
+    <a href="https://sites.google.com/view/classroom6x/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>Classroom games</h2>
+      <p>Generic games</p>
+    </div>
+    <a href="https://dnrweqffuwjtx.cloudfront.net/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>AlexInfanti Proxy</h2>
+      <p>Proxy - Unblocked browser (password required)</p>
+    </div>
+    <a href="https://www-proxy.alexinfanti.com" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <div class="entry">
+    <div>
+      <h2>Unblocked Games</h2>
+      <p>Generic games - a lot of them</p>
+    </div>
+    <a href="https://unblocked-games-g.gitlab.io/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+  </div>
+
+
+  <p class="note">
+    Lucas Study · Your personal study directory
+  </p>
+
+</section>
+
+</main>
+
+
+<script>
+
+(function () {
+
+  const passwordInput =
+    document.getElementById("password");
+
+  const unlockButton =
+    document.getElementById("unlockButton");
+
+  const errorMessage =
+    document.getElementById("error");
+
+
+  function unlock() {
+
+    if (passwordInput.value.trim() === "29690") {
+
+      document.getElementById("login").style.display = "none";
+
+      document.getElementById("directory").style.display = "block";
+
+    } else {
+
+      errorMessage.textContent =
+        "Incorrect password. Please try again.";
+
+      passwordInput.focus();
+
+      passwordInput.select();
+
+    }
+
+  }
+
+
+  unlockButton.addEventListener("click", unlock);
+
+  passwordInput.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+      unlock();
+    }
+
+  });
+
+})();
+
+</script>
+
+</body>
+</html>
